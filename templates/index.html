@@ -1,0 +1,517 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#ffffff" />
+    <title>Ибраш Строй — брусчатка в Актау</title>
+    <meta
+      name="description"
+      content="Ибраш Строй: производство и продажа брусчатки. Актау и Мангистауская область. Быстрый расчёт, доставка, гарантия."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="icon" type="image/png" href="{{ url_for('static', filename='img/logo.png') }}" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}" />
+    <script defer src="{{ url_for('static', filename='js/main.js') }}"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#hero">Перейти к содержимому</a>
+
+    <header class="header" data-header>
+      <div class="container header__inner">
+        <a class="brand" href="#hero" aria-label="Ибраш Строй">
+          <img
+            class="brand__logo"
+            src="{{ url_for('static', filename='img/logo.png') }}"
+            alt="Ибраш Строй"
+            width="38"
+            height="38"
+            loading="eager"
+          />
+          <span class="brand__text">
+            <span class="brand__name">Ибраш Строй</span>
+            <span class="brand__tag">ИП «Брусчатка Мангистау»</span>
+          </span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-label="Открыть меню" data-nav-toggle>
+          <span></span><span></span><span></span>
+        </button>
+
+        <nav class="nav" data-nav>
+          <a class="nav__link" href="#grades">Марки бетона</a>
+          <a class="nav__link" href="#services">Услуги</a>
+          <a class="nav__link" href="#products">Изделия</a>
+          <a class="nav__link" href="#contacts">Контакты</a>
+        </nav>
+
+        <div class="header__cta">
+          <a
+            class="btn btn--wa"
+            href="https://wa.me/77021653434"
+            target="_blank"
+            rel="noreferrer"
+            aria-label="Написать в WhatsApp"
+          >
+            WhatsApp
+          </a>
+          <a class="phone" href="tel:+77021653434" aria-label="Позвонить">
+            +7 702 165 3434
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="hero" class="hero">
+        <div class="hero__bg" aria-hidden="true"></div>
+        <div class="container hero__inner">
+          <div class="hero__content">
+            <p class="hero__eyebrow">Ибраш Строй</p>
+            <h1 class="hero__title">Яркая брусчатка от производителя — Актау и Мангистауская область</h1>
+            <p class="hero__lead">
+              Производство, продажа и укладка брусчатки. Быстрый расчёт стоимости, доставка и
+              аккуратная укладка под ключ.
+            </p>
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#calc">Рассчитать стоимость</a>
+              <a class="btn btn--ghost" href="#products">Смотреть изделия</a>
+            </div>
+            <div class="hero__badges" role="list">
+              <div class="badge" role="listitem">
+                <div class="badge__icon" aria-hidden="true">🚚</div>
+                <div class="badge__text">
+                  <div class="badge__title">Доставка</div>
+                  <div class="badge__desc">По городу и области</div>
+                </div>
+              </div>
+              <div class="badge" role="listitem">
+                <div class="badge__icon" aria-hidden="true">📏</div>
+                <div class="badge__text">
+                  <div class="badge__title">Честный объём</div>
+                  <div class="badge__desc">Смета и договор</div>
+                </div>
+              </div>
+              <div class="badge" role="listitem">
+                <div class="badge__icon" aria-hidden="true">🛡️</div>
+                <div class="badge__text">
+                  <div class="badge__title">Гарантия</div>
+                  <div class="badge__desc">На изделия и работу</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="hero__card" id="calc" aria-label="Быстрый расчёт">
+            <h2 class="card__title">Расчёт за 5 минут</h2>
+            <p class="card__desc">Оставьте номер — с вами свяжутся и рассчитают количество и цену.</p>
+
+            <form class="form" data-lead-form>
+              <label class="field">
+                <span class="field__label">Имя</span>
+                <input class="field__input" name="name" autocomplete="name" placeholder="Например, Аян" />
+              </label>
+              <label class="field">
+                <span class="field__label">Телефон</span>
+                <input
+                  class="field__input"
+                  name="phone"
+                  autocomplete="tel"
+                  inputmode="tel"
+                  placeholder="+7 ___ ___ __ __"
+                  required
+                />
+              </label>
+              <label class="field">
+                <span class="field__label">Что нужно</span>
+                <select class="field__input" name="topic">
+                  <option value="Брусчатка">Брусчатка</option>
+                  <option value="Укладка">Укладка</option>
+                  <option value="Доставка">Доставка</option>
+                  <option value="Другое">Другое</option>
+                </select>
+              </label>
+              <button class="btn btn--primary btn--full" type="submit">Отправить</button>
+              <p class="form__hint">
+                Нажимая «Отправить», вы соглашаетесь на обработку данных для связи.
+              </p>
+              <p class="form__ok" data-form-ok hidden>Заявка готова — открою WhatsApp для отправки.</p>
+            </form>
+          </aside>
+        </div>
+      </section>
+
+      <section id="grades" class="section">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="section__title">Марки бетона и цены за м³</h2>
+            <p class="section__subtitle">
+              Если вам нужно бетонное основание под брусчатку — подберём марку и посчитаем объём.
+            </p>
+          </div>
+
+          <div class="grid grid--4">
+            <article class="tile">
+              <div class="tile__top">
+                <div class="tile__grade">M100</div>
+                <div class="tile__hint">В7.5</div>
+              </div>
+              <div class="tile__title">Лёгкий бетон</div>
+              <div class="tile__desc">Подготовительные работы, подбетонка.</div>
+              <div class="tile__bottom">
+                <div class="tile__price">29 900 ₸</div>
+                <div class="tile__actions">
+                  <a class="pill" href="#calc">О товаре</a>
+                  <a class="pill pill--accent" href="#calc">Расчёт</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="tile">
+              <div class="tile__top">
+                <div class="tile__grade">M150</div>
+                <div class="tile__hint">В10</div>
+              </div>
+              <div class="tile__title">Подготовительный</div>
+              <div class="tile__desc">Полы и лёгкие фундаменты.</div>
+              <div class="tile__bottom">
+                <div class="tile__price">30 900 ₸</div>
+                <div class="tile__actions">
+                  <a class="pill" href="#calc">О товаре</a>
+                  <a class="pill pill--accent" href="#calc">Расчёт</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="tile">
+              <div class="tile__top">
+                <div class="tile__grade">M200</div>
+                <div class="tile__hint">В15</div>
+              </div>
+              <div class="tile__title">Стандартный</div>
+              <div class="tile__desc">Универсальное решение для частного сектора.</div>
+              <div class="tile__bottom">
+                <div class="tile__price">32 900 ₸</div>
+                <div class="tile__actions">
+                  <a class="pill" href="#calc">О товаре</a>
+                  <a class="pill pill--accent" href="#calc">Расчёт</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="tile">
+              <div class="tile__top">
+                <div class="tile__grade">M250</div>
+                <div class="tile__hint">В20</div>
+              </div>
+              <div class="tile__title">Укреплённый</div>
+              <div class="tile__desc">Для повышенной нагрузки и влажности.</div>
+              <div class="tile__bottom">
+                <div class="tile__price">33 900 ₸</div>
+                <div class="tile__actions">
+                  <a class="pill" href="#calc">О товаре</a>
+                  <a class="pill pill--accent" href="#calc">Расчёт</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="section__foot">
+            <a class="btn btn--ghost" href="#calc">Сделать расчёт</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="section section--muted">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="section__title">Услуги</h2>
+            <p class="section__subtitle">Под ключ: от консультации и расчёта до монтажа и уборки.</p>
+          </div>
+
+          <div class="grid grid--3">
+            <article class="card">
+              <h3 class="card__h">Производство брусчатки</h3>
+              <p class="card__p">Вибропресс, ровная геометрия, стабильный цвет и прочность.</p>
+              <ul class="list">
+                <li>Плитка и поребрик</li>
+                <li>Разные формы и фактуры</li>
+                <li>Опт и розница</li>
+              </ul>
+              <a class="card__link" href="#calc">Рассчитать</a>
+            </article>
+
+            <article class="card">
+              <h3 class="card__h">Укладка брусчатки</h3>
+              <p class="card__p">Подготовка основания, бордюры, уклон, аккуратные швы.</p>
+              <ul class="list">
+                <li>Дворы и парковки</li>
+                <li>Тротуары и аллеи</li>
+                <li>Отмостка</li>
+              </ul>
+              <a class="card__link" href="#calc">Вызвать замер</a>
+            </article>
+
+            <article class="card">
+              <h3 class="card__h">Доставка и разгрузка</h3>
+              <p class="card__p">Привезём на объект и разгрузим в удобное время.</p>
+              <ul class="list">
+                <li>По городу и области</li>
+                <li>Согласуем окно</li>
+                <li>Помощь с подъездом</li>
+              </ul>
+              <a class="card__link" href="#calc">Уточнить цену</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="products" class="section">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="section__title">Прайс-лист</h2>
+            <p class="section__subtitle">
+              Актуальные цены. Если у вас есть фотографии изделий — добавим их в карточки и галерею.
+            </p>
+          </div>
+
+          <div class="product-grid" aria-label="Товары и цены">
+            {% for p in products %}
+              <article class="p-card">
+                <div class="p-card__img">
+                  <img
+                    src="{{ url_for('static', filename='img/products/' ~ p.id ~ '.png') }}"
+                    alt="{{ p.name }}"
+                    loading="lazy"
+                    onerror="this.closest('.p-card').classList.add('p-card--noimg'); this.remove();"
+                  />
+                  <div class="p-card__badge">№ {{ p.id }}</div>
+                </div>
+                <div class="p-card__body">
+                  <div class="p-card__title">{{ p.name }}</div>
+                  <div class="p-card__bottom">
+                    <div class="p-card__price">{{ "{:,}".format(p.price).replace(",", " ") }} {{ p.unit }}</div>
+                    <div class="p-card__actions">
+                      <a class="pill" href="#calc">Расчёт</a>
+                      <a
+                        class="pill pill--accent"
+                        href="https://wa.me/77021653434?text={{ ('Здравствуйте! Хочу заказать: ' ~ p.name ~ '. Цена: ' ~ p.price ~ ' ₸.') | urlencode }}"
+                        target="_blank"
+                        rel="noreferrer"
+                        >WhatsApp</a
+                      >
+                    </div>
+                  </div>
+                </div>
+              </article>
+            {% endfor %}
+          </div>
+
+          <div class="section__foot">
+            <a class="btn btn--primary" href="#calc">Запросить расчёт</a>
+            <a class="btn btn--ghost" href="#contacts">Контакты</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--muted" id="partners">
+        <div class="container">
+          <div class="split">
+            <div class="split__left">
+              <h2 class="section__title">Почему выбирают нас</h2>
+              <p class="section__subtitle">Собственное производство и команда укладки — без посредников.</p>
+              <div class="stats">
+                <div class="stat">
+                  <div class="stat__n">10+</div>
+                  <div class="stat__t">лет на рынке</div>
+                </div>
+                <div class="stat">
+                  <div class="stat__n">1000+</div>
+                  <div class="stat__t">объектов</div>
+                </div>
+                <div class="stat">
+                  <div class="stat__n">24/7</div>
+                  <div class="stat__t">на связи</div>
+                </div>
+              </div>
+            </div>
+            <div class="split__right">
+              <div class="logos" aria-label="Партнеры">
+                <div class="logo-tile"></div>
+                <div class="logo-tile"></div>
+                <div class="logo-tile"></div>
+                <div class="logo-tile"></div>
+                <div class="logo-tile"></div>
+                <div class="logo-tile"></div>
+              </div>
+              <p class="muted">
+                Тут будет партнёры и сертификаты
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contacts" class="section">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="section__title">Контакты</h2>
+            <p class="section__subtitle">Позвоните или напишите — быстро ответим и сделаем расчёт.</p>
+          </div>
+
+          <div class="contact">
+            <div class="contact__info">
+              <div class="contact__block">
+                <div class="contact__label">Телефон</div>
+                <a class="contact__value" href="tel:+77021653434">+7 702 165 3434</a>
+              </div>
+              <div class="contact__block">
+                <div class="contact__label">WhatsApp</div>
+                <a
+                  class="contact__value"
+                  href="https://wa.me/77021653434"
+                  target="_blank"
+                  rel="noreferrer"
+                  >Написать в WhatsApp</a
+                >
+              </div>
+              <div class="contact__block">
+                <div class="contact__label">Email</div>
+                <a class="contact__value" href="mailto:Bruschatka09@mail.ru">Bruschatka09@mail.ru</a>
+              </div>
+              <div class="contact__block">
+                <div class="contact__label">Офис (2GIS)</div>
+                <a
+                  class="contact__value"
+                  href="https://2giskz.app/aktau/geo/70000001103885687"
+                  target="_blank"
+                  rel="noreferrer"
+                  >Открыть офис на карте</a
+                >
+                <div class="contact__small">г. Актау, Казахстан</div>
+              </div>
+              <div class="contact__block">
+                <div class="contact__label">Завод (2GIS)</div>
+                <a
+                  class="contact__value"
+                  href="https://2giskz.app/aktau/geo/70000001032323367"
+                  target="_blank"
+                  rel="noreferrer"
+                  >Открыть завод на карте</a
+                >
+              </div>
+
+              <div class="contact__actions">
+                <a class="btn btn--primary" href="#calc">Рассчитать стоимость</a>
+                <a class="btn btn--ghost" href="#products">Каталог</a>
+              </div>
+
+              <details class="details">
+                <summary class="details__summary">Реквизиты и адрес производства</summary>
+                <div class="details__body">
+                  <div class="kv">
+                    <div class="kv__k">ИП</div>
+                    <div class="kv__v">Брусчатка Мангистау</div>
+                  </div>
+                  <div class="kv">
+                    <div class="kv__k">Адрес</div>
+                    <div class="kv__v">
+                      Республика Казахстан, Мангистауская область, г. Актау, Мунайлинский район,
+                      Производственная база №4, участок № 32/7
+                    </div>
+                  </div>
+                  <div class="kv">
+                    <div class="kv__k">ИИК</div>
+                    <div class="kv__v">KZ 548562204121105797</div>
+                  </div>
+                  <div class="kv">
+                    <div class="kv__k">ИНН</div>
+                    <div class="kv__v">970416450421</div>
+                  </div>
+                  <div class="kv">
+                    <div class="kv__k">Банк</div>
+                    <div class="kv__v">ДБ АО «Банк Центр Кредит»</div>
+                  </div>
+                </div>
+              </details>
+            </div>
+
+            <div class="contact__map" aria-label="Карта">
+              <div class="ya-map" aria-label="Яндекс Карта">
+                <script
+                  type="text/javascript"
+                  charset="utf-8"
+                  async
+                  src="https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3A31f07c91a1487874a4ecf1132ee7c3ceeb8523823392a7ec949bb699344b94d3&amp;width=100%25&amp;height=100%25&amp;lang=ru_RU&amp;scroll=true"
+                ></script>
+                <noscript>
+                  <a
+                    class="btn btn--ghost"
+                    href="https://2giskz.app/aktau/geo/70000001103885687"
+                    target="_blank"
+                    rel="noreferrer"
+                    >Открыть карту</a
+                  >
+                </noscript>
+              </div>
+              <div class="map-links" aria-label="Ссылки на карты">
+                <a
+                  class="btn btn--ghost"
+                  href="https://2giskz.app/aktau/geo/70000001103885687"
+                  target="_blank"
+                  rel="noreferrer"
+                  >Офис в 2GIS</a
+                >
+                <a
+                  class="btn btn--ghost"
+                  href="https://2giskz.app/aktau/geo/70000001032323367"
+                  target="_blank"
+                  rel="noreferrer"
+                  >Завод в 2GIS</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__left">
+          <div class="footer__brandline">
+            <img
+              class="footer__logo"
+              src="{{ url_for('static', filename='img/logo.png') }}"
+              alt="Ибраш Строй"
+              width="34"
+              height="34"
+              loading="lazy"
+            />
+            <div>
+              <div class="footer__brand">Ибраш Строй</div>
+              <div class="footer__muted">Брусчатка • Производство • Укладка</div>
+            </div>
+          </div>
+        </div>
+        <div class="footer__right">
+          <a class="footer__link" href="#hero">Наверх</a>
+          <span class="footer__dot" aria-hidden="true">•</span>
+          <a class="footer__link" href="#contacts">Контакты</a>
+        </div>
+      </div>
+    </footer>
+
+    <a class="fab" href="https://wa.me/77021653434" target="_blank" rel="noreferrer" aria-label="WhatsApp">
+      <span class="fab__icon" aria-hidden="true">WA</span>
+    </a>
+  </body>
+</html>
+
